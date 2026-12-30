@@ -20,7 +20,9 @@ echo "Building mod for all Minecraft versions..."
 # ./gradlew clean
 
 
-build_version "26.3"
+
+build_version "26.4"
+build_version "26.4.1"
 
 
 

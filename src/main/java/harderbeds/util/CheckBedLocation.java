@@ -22,7 +22,7 @@ public class CheckBedLocation {
 
             var structureReference = serverWorld.structureManager().getStructureWithPieceAt(pos, StructureTags.VILLAGE);
 
-            if (structureReference != null && structureReference.isValid()) {
+            if (structureReference != null) {
                 if(Harderbeds.debug) System.out.println("Bed is in village structure!");
                 return true;
             } else {
